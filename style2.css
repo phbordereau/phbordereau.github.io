@@ -1,0 +1,523 @@
+@font-face {
+    font-family: 'sharebold';
+    src: url('Share-Bold-webfont.eot');
+    src: url('Share-Bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('Share-Bold-webfont.woff2') format('woff2'),
+         url('Share-Bold-webfont.woff') format('woff'),
+         url('Share-Bold-webfont.ttf') format('truetype'),
+         url('Share-Bold-webfont.svg#sharebold') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'aileronblack';
+    src: url('Aileron-Black-webfont.eot');
+    src: url('Aileron-Black-webfont.eot?#iefix') format('embedded-opentype'),
+         url('Aileron-Black-webfont.woff2') format('woff2'),
+         url('Aileron-Black-webfont.woff') format('woff'),
+         url('Aileron-Black-webfont.ttf') format('truetype'),
+         url('Aileron-Black-webfont.svg#aileronblack') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+h1
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+h2
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+h3
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: 20px;
+}
+
+h4{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+h5{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+p
+{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 200;
+    font-size: 15px;
+    margin-right: 80px;
+    margin-left: 80px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    justify-content: center;
+    text-align: justify;
+}
+
+strong{
+    font-weight: 400;
+}
+
+.bannerimage {
+  width: 100%;
+  height: 300px;
+  background-image: url(images/background.jpg);
+  background-position: center;
+}
+
+body{
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgcontainer{
+  background-image: url(images/background.jpg);
+height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.imgcontainer_footer{
+    margin-top: 150px;
+  background-image: url(images/panorama2.png);
+    height: 300px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.innercontainer{
+    text-align: center;
+    position: absolute;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.titlebanner {
+    color: white;
+    fontsize: 4em;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+    /*border-right: .15em solid orange; /* The typwriter cursor */
+    animation-duration: 1s;
+    animation-name: slidein;
+}
+
+.subtitlebanner {
+    color: white;
+    font-size: 1.5em;
+    margin-top: -20px;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden; /* Ensures the content is not revealed until the animation */
+    /*border-right: .15em solid orange; /* The typwriter cursor */
+    animation-duration: 2s;
+    /*animation-delay: 1s;*/
+    animation-name: slidein;
+}
+
+@keyframes slidein {
+  from {
+    margin-left: 100%;
+    width: 300%;
+  }
+
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+}
+
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: orange }
+}
+
+@media only screen and (max-width:  920px){
+    .inner-container{
+        margin-top: 100px
+    }
+}
+
+@media only screen and (max-width:  700px){
+    .inner-container{
+        margin-top: 150px
+    }
+    .titlebanner{
+        font-size: 2em;
+    }
+    .subtitlebanner{
+        font-size: 1em;
+    }
+}
+
+#linkedin_logo{
+    height: 40px;
+    object-position: center;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.social-menu{
+    left: 50%;
+    transform: translate(-50%,50%);
+    position: absolute;
+    text-align: center;
+}
+
+.project{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    margin-left: 70px;
+    margin-right: 70px;
+    padding: 15px;
+    
+    border-radius: 20px;
+    cursor: pointer;
+
+    display: flex;
+    align-items:center;
+}
+
+.project:hover{
+    box-shadow: 0 0 12px black;
+    transition: 0.2s ease-in;
+}
+
+.textblock{
+    font-family: 'Poppins', sans-serif;
+    padding-left: 20px;
+    justify-content: center;
+    text-align: justify;
+}
+
+.iconproj {
+    height: 120px;
+    width: 120px;
+    border-radius: 100px;
+    object-position: top;
+    border: 1px solid black;
+}
+
+.projtxt {
+    font-size: 12px;
+    font-weight: 200;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+/* Style buttons */
+.btn{
+  background-color: white;
+  padding: 12px 30px;
+  cursor: pointer;
+  font-size: 20px;
+  color: black;
+  border-radius: 30px;
+}
+.red{
+  color: red;
+  border: 2px solid red;
+}
+.black{
+  color: black;
+  border: 2px solid black;
+}
+
+/* Darker background on mouse-over */
+.btn.black:hover {
+  background-color: black;
+  color: rgb(226, 226, 226);
+  transition: all 0.3s ease;
+}
+.btn.red:hover {
+  background-color: red;
+  color: rgb(226, 226, 226);
+  transition: all 0.3s ease;
+}
+
+
+.fa{
+    padding: 10px;
+    font-size: 30px;
+    width: 70px;
+    text-decoration: none;
+    align-items: center;
+}
+
+.fa:hover {
+  opacity: 0.7;
+  transition-duration: 0.3s;
+}
+
+/*-----------------------------------------
+
+:root {
+  --nav-icon-width: 50px;
+  --nav-border-width: 8px;
+}
+
+.page-container {
+  height: inherit;
+  display: flex;
+}
+
+.main {
+  height: inherit;
+  padding: 0;
+  padding-left: var(--nav-border-width);
+  overflow-y: auto;
+}
+
+.nav {
+  width: 200px;
+  height: inherit;
+  position: relative;
+  background-color: #eeeeee;
+  transition: width 0.2s;
+  flex-shrink: 0;
+}
+
+.nav--collapsed {
+  width: var(--nav-icon-width);
+}
+
+.nav--collapsed .nav__label {
+  display: none;
+}
+
+.nav__link {
+  display: flex;
+  align-items: center;
+  color: rgba(0, 0, 0, 0.75);
+  text-decoration: none;
+}
+
+.nav__link:hover {
+  background-color: #dddddd;
+}
+
+.nav__icon-container {
+  width: var(--nav-icon-width);
+  height: var(--nav-icon-width);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav__label {
+  white-space: nowrap;
+}
+
+.nav__border {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: var(--nav-border-width);
+  height: inherit;
+  background-color: #dddddd;
+  transition: background-color 0.2s;
+  cursor: ew-resize;
+}
+
+.nav__border:hover {
+  background-color: #cccccc;
+}
+
+
+-----------------------------------------*/
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    min-height: 8vh;
+    background-color: rgb(0, 128, 128);
+    font-family: 'Poppins', sans-serif;
+}
+
+.logo{
+    /*color: rgb(226, 226, 226);*/
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 20px;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    width: 40%;
+    z-index: 1;
+}
+.nav-links li{
+    list-style: none;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-weight: 400;
+    font-size: 14px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px rgb(0, 128, 128);
+}
+
+.burger{
+    display: none;
+    cursor: pointer;
+}
+
+.burger div{
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+@media screen and (max-width:1024px){
+    .nav-links{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    }
+}
+
+@media screen and (max-width:768px){
+    body{
+        overflow-x: hidden;
+    }
+    .nav-links{
+        position: absolute;
+        right: 0px;
+        height: 92vh;
+        top: 8vh;
+        background-color: rgb(0, 128, 128);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 50%;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-in;
+    }
+    .nav-links li{
+        opacity: 0;
+    }
+    .nav-links a{
+        font-size: 20px;
+    }
+    .nav-links a:hover{
+        border: 2px solid white;
+        transition-duration: 0.5s;
+    }
+    .burger{
+    display: block;
+    }
+}
+
+.nav-active{
+    transform: translateX(0%);
+}
+
+@keyframes navLinkFade{
+    from{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.toggle .line1{
+    transform: rotate(-405deg) translate(-5px,6px);
+}
+
+.toggle .line2{
+    opacity: 0;
+}
+
+.toggle .line3{
+    transform: rotate(405deg) translate(-5px,-6px);
+}
+
+
+
+/* ---------- Scroller animation ---------- */
+
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+  position: relative;
+  letter-spacing: 0.04em;
+}
+.section {
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  padding: 0;
+  text-align: center;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bg1 {
+  background-color: #ccc;
+}
+.bg2 {
+  background-color: #333;
+}
+.revealUp {
+  opacity: 0;
+  visibility: hidden;
+}
+.spacer {
+  height: 50vh;
+  background-color: #000;
+}

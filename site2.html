@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>My webpage</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheetbebas" href="stylesheetbebas.css" type="text/css" charset="utf-8" />
+        <link rel="stylesheetbaileron" href="stylesheetaileron.css" type="text/css" charset="utf-8" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com"> 
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+		<!-- Icons -->
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+    </head>
+
+    <body>
+    	<!-- Menu déroulant
+    	<div class="page-container">
+    		<nav class="nav">
+      			<div class="nav__border"></div>
+      			<a href="#" class="nav__link">
+        			<div class="nav__icon-container">
+          				<i class="material-icons">dashboard</i>
+        			</div>
+        			<span class="nav__label">Dashboard</span>
+      			</a>
+      			<a href="#" class="nav__link">
+        			<div class="nav__icon-container">
+          				<i class="material-icons">alarm</i>
+        			</div>
+        			<span class="nav__label">Alerts</span>
+      			</a>
+      			<a href="#" class="nav__link">
+        			<div class="nav__icon-container">
+          				<i class="material-icons">extension</i>
+        			</div>
+        			<span class="nav__label">Plugins</span>
+      			</a>
+      			<a href="#" class="nav__link">
+        			<div class="nav__icon-container">
+          				<i class="material-icons">power_settings_new</i>
+        			</div>
+        			<span class="nav__label">Log Out</span>
+      			</a>
+    		</nav>
+    		<main class="main">
+
+    		</main>
+  		</div>
+  		<script>
+    // Navigation
+    {
+      const collapsedClass = "nav--collapsed";
+      const lsKey = "navCollapsed";
+      const nav = document.querySelector(".nav");
+      const navBorder = nav.querySelector(".nav__border");
+      if (localStorage.getItem(lsKey) === "true") {
+        nav.classList.add(collapsedClass);
+      }
+      navBorder.addEventListener("click", () => {
+        nav.classList.toggle(collapsedClass);
+        localStorage.setItem(lsKey, nav.classList.contains(collapsedClass));
+      });
+    }
+  </script>
+    	Fin menu déroulant -->
+
+		<!-- Début barre navigation -->
+
+    	<nav>
+    		<div class="logo">
+    				<h4>Philémon Bordereau</h4>
+    		</div>
+    		<ul class="nav-links">
+    			<li>
+    				<a href="site.html">Home</a>
+    			</li>
+    			<li>
+    				<a href="page2.html">Publications</a>
+    			</li>
+    			<li>
+    				<a href="#">Research</a>
+    			</li>
+    			<li>
+    				<a href="#">Other</a>
+    			</li>
+    		</ul>
+    		<div class="burger">
+    			<div class="line1"></div>
+    			<div class="line2"></div>
+    			<div class="line3"></div>
+    		</div>
+    	</nav>
+
+    	<script src="app.js"></script>
+
+    	<!-- Fin barre navigation -->
+
+    	<!--
+    	<header>
+    		My personal webpage
+		</header>
+		-->
+
+		
+  		<div class="imgcontainer">
+  			<div class="innercontainer">
+  				<h1 class="titlebanner"> Philémon Bordereau </h1>
+  			</div>
+  		</div>
+  		
+
+    	<!-- <div class="styledimg"> </div> -->
+
+    	<!--
+    	<p>
+  		<figure>
+    		<img src="images/photo1.jpg" alt="Me" />
+		</figure>
+		</p>
+		-->
+
+    	<h2>About me<br /></h2>
+       <p>I am a PhD student at EPFL in the group of Prof. Juhan Aru. I specialize in <strong>random geometry</strong>, which is a field of probability theory concerned with the study of (conformally invariant) objects arising as scaling limits of discrete statistical mechanics models. Recently, I have also grown interested in the topic of conformal uniformization, and more broadly the rich interplay between probability theory and complex analysis. <br />
+       
+       My best mathematical friends are the Gaussian Free Field, Schramm-Loewner Evolutions and Conformal Loop Ensembles, and Schramm's transboundary modulus. I would also like to become more friends with Conformal Field Theory!</p>
+
+		
+
+		<!-- 
+		<button class="btn black"><i class="fa fa-download"></i> <a style="text-decoration:none;" href="cv.pdf">My CV</a></button>
+		<button class="btn red"><i class="fa fa-download"></i> <a style="text-decoration:none;" href="mailto: pbordereau@student.ethz.ch">Send Email</a></button>
+		-->
+
+		<div class="social-menu">
+			<a href="CV.pdf">
+				<i class="fa fa-file-text-o fa-3x" aria-hidden="true"></i>
+			</a>
+
+			<a href="https://www.linkedin.com/in/philémon-bordereau-a2904a1a4/">
+				<i class="fa fa-linkedin fa-3x" aria-hidden="true"></i>
+			</a>
+
+			<a href="mailto: philemon.bordereau@epfl.ch">
+				<i class="fa fa-envelope-o fa-3x" aria-hidden="true"></i>
+			</a>	
+		</div>
+
+		<!--
+		<div class="imgcontainer_footer">
+  		</div>
+  		-->
+
+		<footer>
+		
+		</footer>
+	</body>
+</html>
