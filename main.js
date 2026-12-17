@@ -3,10 +3,12 @@
 // Height of a banner: the full window width, and the picture's own ratio. Set
 // explicitly rather than with aspect-ratio alone, which some engines combine badly
 // with a stretched flex item and end up narrower than the window.
-function fitHero(hero, image) {
+function fitHero(hero, image, maxScreen) {
   const ratio = image.naturalHeight / image.naturalWidth;
   const apply = function () {
-    hero.style.height = Math.round(hero.clientWidth * ratio) + "px";
+    let height = Math.round(hero.clientWidth * ratio);
+    if (maxScreen) height = Math.min(height, Math.round(window.innerHeight * maxScreen));
+    hero.style.height = height + "px";
   };
   apply();
   window.addEventListener("resize", apply);
@@ -61,6 +63,39 @@ function fitHero(hero, image) {
   }
 
   load("images/profile2.jpg", function () { load("images/profile2.jpeg"); });
+})();
+
+// Other banner: one of images/other1.jpeg … other5.jpeg, chosen at random, like the
+// panoramas on the home page. Its height follows the picture, capped so that the
+// banner still fits on the screen. profile3.jpg, set in the stylesheet, stays only
+// if none of the five is there.
+(function () {
+  const hero = document.querySelector('[data-hero="other"]');
+  if (!hero) return;
+
+  const count = 5;
+  const start = Math.floor(Math.random() * count);
+
+  function show(url, onerror) {
+    const probe = new Image();
+    probe.onload = function () {
+      hero.style.backgroundImage = 'url("' + probe.src + '")';
+      hero.style.backgroundPosition = "center";
+      fitHero(hero, probe, 0.88);
+    };
+    probe.onerror = onerror || null;
+    probe.src = url;
+  }
+
+  let tries = 0;
+  function attempt() {
+    if (tries >= count) return;                     // nothing found: CSS fallback stays
+    const number = ((start + tries++) % count) + 1;
+    const base = "images/other" + number;
+    show(base + ".jpeg", function () { show(base + ".jpg", attempt); });
+  }
+
+  attempt();
 })();
 
 // Mobile menu

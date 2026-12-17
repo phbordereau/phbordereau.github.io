@@ -277,6 +277,17 @@ a {
   background-position: center 8%;
 }
 
+/* A taller banner (main.js gives it the picture's own height): keep the photo bright
+   and darken only the strip behind the title. */
+.hero[data-hero="other"]::before {
+  background: linear-gradient(
+    to top,
+    rgba(12, 20, 20, 0.66) 0%,
+    rgba(12, 20, 20, 0.22) 22%,
+    rgba(12, 20, 20, 0) 40%
+  );
+}
+
 /* ---------- Page content ---------- */
 
 main.wrap {
